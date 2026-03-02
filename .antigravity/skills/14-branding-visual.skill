@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_14_BRANDING_VISUAL",
+  "name": "Branding Visual",
+  "version": "1.0.0",
+  "trigger": "Definir branding",
+  "requirements": ["MANIFEST: DESIGN_SYSTEM_GENERATED"],
+  "rules": [
+    "Establecer directrices de uso del logotipo (espacios seguros, variaciones, restricciones).",
+    "Definir colores de marca con equivalencias exactas en HEX, RGB y HSL.",
+    "Definir stack tipográfico global y jerarquía de encabezados.",
+    "Generar guías de estilo fotográfico o ilustraciones si aplican al proyecto."
+  ],
+  "output_files": [
+    "docs/14_BRANDING.md"
+  ],
+  "manifest_update": "BRANDING_DEFINED"
+}

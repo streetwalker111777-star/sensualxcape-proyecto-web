@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_48_INCIDENT_MANAGEMENT",
+  "name": "Gestión de Incidentes",
+  "version": "1.0.0",
+  "trigger": "Generar protocolos de incidentes",
+  "requirements": ["MANIFEST: OBSERVABILITY_IMPLEMENTED"],
+  "rules": [
+    "Generar matriz de Severidad de Incidentes (SEV-1 a SEV-4) con tiempos de respuesta (SLA) esperados.",
+    "Redactar un Runbook detallado indicando cómo actuar ante caídas de DB, picos de tráfico o ataques DDoS.",
+    "Establecer una plantilla obligatoria para Postmortems (Blameless) enfocada en los '5 Porqués' y la mitigación futura.",
+    "Definir los roles durante un incidente: Incident Commander, Communications Lead y Operations Lead."
+  ],
+  "output_files": [
+    "docs/incidents/RUNBOOK.md",
+    "docs/incidents/POSTMORTEM_TEMPLATE.md"
+  ],
+  "manifest_update": "INCIDENT_MANAGEMENT_DEFINED"
+}

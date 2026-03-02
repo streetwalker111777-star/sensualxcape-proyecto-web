@@ -1,0 +1,20 @@
+{
+  "skill_id": "SKILL_35_EXTERNAL_INTEGRATIONS",
+  "name": "Integraciones Externas y Webhooks",
+  "version": "1.0.0",
+  "trigger": "Configurar integraciones externas",
+  "requirements": ["MANIFEST: BUSINESS_LOGIC_IMPLEMENTED"],
+  "rules": [
+    "Implementar clientes tipados para servicios de Email (Resend/SendGrid) y Pagos (Stripe/LemonSqueezy).",
+    "Configurar endpoints dedicados y seguros para recibir Webhooks, validando siempre la firma criptográfica (Signature).",
+    "Integrar telemetría y Analytics Server-Side (Mixpanel/PostHog) aislando la lógica en servicios dedicados.",
+    "Manejar fallos de APIs externas mediante reintentos exponenciales (Exponential Backoff) y Circuit Breakers.",
+    "Prohibir el almacenamiento en texto plano de cualquier API Key externa."
+  ],
+  "output_files": [
+    "src/backend/infrastructure/providers/email.provider.ts",
+    "src/backend/infrastructure/providers/payment.provider.ts",
+    "src/backend/modules/webhooks/webhooks.controller.ts"
+  ],
+  "manifest_update": "EXTERNAL_INTEGRATIONS_CONFIGURED"
+}

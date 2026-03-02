@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_17_STACK_SELECTION",
+  "name": "Selección de Stack Tecnológico",
+  "version": "1.0.0",
+  "trigger": "Definir stack tecnologico",
+  "requirements": ["MANIFEST: HANDOFF_COMPLETED"],
+  "rules": [
+    "Seleccionar y justificar técnicamente: Frontend, Backend, Base de Datos y Auth.",
+    "Definir servicios de infraestructura: Hosting, CDN, Storage (S3/R2) y Email provider.",
+    "Seleccionar pasarela de pagos si aplica (ej. Stripe, PayPal) justificando comisiones y APIs.",
+    "La justificación debe basarse en escalabilidad, costos y 'time-to-market', rechazando tecnologías por simple 'hype'."
+  ],
+  "output_files": [
+    "docs/17_TECH_STACK.md"
+  ],
+  "manifest_update": "STACK_DEFINED"
+}

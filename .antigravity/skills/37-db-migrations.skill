@@ -1,0 +1,20 @@
+{
+  "skill_id": "SKILL_37_DB_MIGRATIONS",
+  "name": "Setup Base de Datos y Migraciones",
+  "version": "1.0.0",
+  "trigger": "Configurar base de datos y migraciones",
+  "requirements": ["MANIFEST: DATA_MODEL_DEFINED"],
+  "rules": [
+    "Establecer sistema de migraciones versionadas y secuenciales (ej. Prisma Migrate o Drizzle Kit).",
+    "Asegurar que toda migración estructural tenga su correspondiente script de 'Rollback' (Down migration).",
+    "Crear un sistema de Seeders para poblar la base de datos con datos de prueba realistas (Faker.js) por entorno.",
+    "Automatizar la validación de tipado del esquema de la DB en el pipeline de CI.",
+    "Restringir la ejecución de migraciones destructivas en el entorno de producción."
+  ],
+  "output_files": [
+    "src/database/migrations/",
+    "src/database/seeders/index.ts",
+    "src/database/seeders/users.seed.ts"
+  ],
+  "manifest_update": "DB_MIGRATIONS_SETUP_COMPLETED"
+}

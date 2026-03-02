@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_16_DEV_HANDOFF",
+  "name": "Handoff a Desarrollo",
+  "version": "1.0.0",
+  "trigger": "Generar handoff",
+  "requirements": ["MANIFEST: PROTOTYPE_INTERACTIONS_DEFINED"],
+  "rules": [
+    "Generar checklist técnico de implementación UI para el desarrollador.",
+    "Exportar specs exactas: medidas en REM, breakpoints precisos, z-index stack.",
+    "Listar assets requeridos con formato exigido (WebP para raster, SVG para vectores, compresión >80%).",
+    "Validar que todos los tokens de diseño (colores, sombras, tipografía) estén mapeados a variables CSS/Tailwind."
+  ],
+  "output_files": [
+    "docs/16_HANDOFF_SPECS.md"
+  ],
+  "manifest_update": "HANDOFF_COMPLETED"
+}

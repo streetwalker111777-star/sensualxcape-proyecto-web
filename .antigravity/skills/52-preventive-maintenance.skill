@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_52_PREVENTIVE_MAINTENANCE",
+  "name": "Mantenimiento Preventivo",
+  "version": "1.0.0",
+  "trigger": "Configurar mantenimiento preventivo",
+  "requirements": ["MANIFEST: POST_LAUNCH_VERIFIED"],
+  "rules": [
+    "Configurar bots de actualización de dependencias (Dependabot o Renovate) con auto-merge para parches menores/seguridad.",
+    "Establecer política de rotación de secretos: Forzar la renovación de API Keys y contraseñas de DB cada 90 días.",
+    "Programar auditorías de código muerto (Dead Code Elimination) mensuales.",
+    "Revisar y afinar (tuning) las alertas de observabilidad para evitar la 'Fatiga de Alertas' en el equipo."
+  ],
+  "output_files": [
+    ".github/dependabot.yml",
+    "docs/52_MAINTENANCE_SCHEDULE.md"
+  ],
+  "manifest_update": "PREVENTIVE_MAINTENANCE_ACTIVE"
+}

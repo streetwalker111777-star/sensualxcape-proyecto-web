@@ -1,0 +1,19 @@
+{
+  "skill_id": "SKILL_41_TESTING_FRONTEND",
+  "name": "Testing Frontend Automatizado",
+  "version": "1.0.0",
+  "trigger": "Implementar testing frontend",
+  "requirements": ["MANIFEST: TEST_STRATEGY_DEFINED"],
+  "rules": [
+    "Configurar Vitest + React Testing Library para pruebas unitarias y de componentes aislados.",
+    "Configurar Playwright (recomendado sobre Cypress por rendimiento) para flujos E2E críticos (Login, Checkout).",
+    "Integrar 'axe-core' en los tests de componentes para auditoría de accesibilidad automatizada.",
+    "Mapear los selectores de test usando atributos data-testid en lugar de clases CSS volátiles."
+  ],
+  "output_files": [
+    "playwright.config.ts",
+    "tests/e2e/auth.spec.ts",
+    "tests/components/setup.ts"
+  ],
+  "manifest_update": "FRONTEND_TESTS_IMPLEMENTED"
+}

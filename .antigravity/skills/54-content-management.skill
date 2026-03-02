@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_54_CONTENT_MANAGEMENT",
+  "name": "Gestión de Contenido (CMS)",
+  "version": "1.0.0",
+  "trigger": "Configurar CMS",
+  "requirements": ["MANIFEST: POST_LAUNCH_VERIFIED"],
+  "rules": [
+    "Configurar Webhooks del CMS (ej. Sanity, Strapi, Contentful) para invalidar la caché del Frontend (ISR/SSG) al publicar.",
+    "Definir roles editoriales estrictos: Draft (Borrador) -> In Review (Revisión) -> Published (Publicado).",
+    "Implementar control de calidad automatizado en el contenido: Validar longitud de metadatos, presencia de alt-texts en imágenes y enlaces rotos.",
+    "Habilitar entornos de 'Preview' para que los editores vean los cambios en tiempo real antes de publicarlos."
+  ],
+  "output_files": [
+    "src/app/api/revalidate/route.ts",
+    "docs/54_CMS_WORKFLOW.md"
+  ],
+  "manifest_update": "CMS_WORKFLOW_ACTIVE"
+}

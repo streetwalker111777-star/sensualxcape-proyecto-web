@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_22_REPO_BOOTSTRAP",
+  "name": "Repo Bootstrap (Estrategia de Repositorio)",
+  "version": "1.0.0",
+  "trigger": "Configurar estrategia de repositorio",
+  "requirements": ["MANIFEST: SECURITY_MODEL_DEFINED"],
+  "rules": [
+    "Determinar y configurar si el proyecto será Multi-repo o Monorepo (Turborepo/Nx).",
+    "Crear la estructura de carpetas raíz para separar aplicaciones (apps/) y paquetes compartidos (packages/).",
+    "Aplicar convenciones de nombres para sub-paquetes (ej: @midominio/ui, @midominio/config).",
+    "Generar plantillas base (README.md, CONTRIBUTING.md) para el equipo."
+  ],
+  "output_files": [
+    "docs/22_REPO_STRATEGY.md",
+    "turbo.json"
+  ],
+  "manifest_update": "REPO_STRATEGY_DEFINED"
+}

@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_05_USER_RESEARCH",
+  "name": "Investigación de Usuario y Contexto",
+  "version": "1.0.0",
+  "trigger": "Analizar usuarios y contexto",
+  "requirements": ["MANIFEST: REGISTRY_INITIALIZED"],
+  "rules": [
+    "Definir 2-3 User Personas principales con datos demográficos y psicográficos.",
+    "Aplicar el framework 'Jobs-to-be-Done' (JTBD) para cada persona.",
+    "Mapear Pains (Puntos de dolor) y Gains (Beneficios esperados).",
+    "Generar matriz de empatía basada en el sector del proyecto."
+  ],
+  "output_files": [
+    "docs/05_USER_RESEARCH.md"
+  ],
+  "manifest_update": "USER_RESEARCH_COMPLETED"
+}

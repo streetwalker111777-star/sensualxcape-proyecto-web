@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_56_LIVE_BACKLOG",
+  "name": "Backlog y Roadmap Vivo",
+  "version": "1.0.0",
+  "trigger": "Actualizar backlog",
+  "requirements": ["MANIFEST: POST_LAUNCH_VERIFIED"],
+  "rules": [
+    "Utilizar un framework de priorización algorítmica (ej. ICE: Impact, Confidence, Ease o RICE) para evaluar nuevas funcionalidades.",
+    "Configurar el framework de A/B Testing en el código para validar hipótesis de UX antes de implementaciones completas.",
+    "Sincronizar el feedback directo de los usuarios (tickets de soporte, encuestas NPS) directamente en la cola de análisis del producto.",
+    "Mantener el ROADMAP.md vivo, marcando features como 'En Exploración', 'Aprobadas' o 'Descartadas (con justificación)'."
+  ],
+  "output_files": [
+    "docs/56_LIVE_BACKLOG.md",
+    "src/lib/ab-testing.ts"
+  ],
+  "manifest_update": "PRODUCT_EVOLUTION_ACTIVE"
+}

@@ -1,0 +1,19 @@
+{
+  "skill_id": "SKILL_04_SKILL_REGISTRY",
+  "name": "Skill Architecture Registry Engine",
+  "version": "1.0.0",
+  "trigger": "Generar catálogo de skills",
+  "requirements": ["MANIFEST: STANDARDS_ENFORCED"],
+  "rules": [
+    "Estructurar el catálogo con el siguiente esquema obligatorio por Skill: [Nombre, Propósito, Inputs, Outputs, Dependencias, Pruebas asociadas, Plantillas utilizadas].",
+    "Sincronizar automáticamente docs/04_SKILL_REGISTRY.md con la base de datos interna en .antigravity/registry.json.",
+    "Validar dependencias: Una skill no puede registrarse si sus 'Inputs' no son el 'Output' de una skill previa (excepto Intake).",
+    "Generar plantilla base para futuras skills en .antigravity/templates/base-skill.json."
+  ],
+  "output_files": [
+    "docs/04_SKILL_REGISTRY.md",
+    ".antigravity/registry.json",
+    ".antigravity/templates/base-skill.json"
+  ],
+  "manifest_update": "REGISTRY_INITIALIZED"
+}

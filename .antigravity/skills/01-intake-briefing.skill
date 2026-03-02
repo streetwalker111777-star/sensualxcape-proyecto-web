@@ -1,0 +1,21 @@
+{
+  "skill_id": "SKILL_01_INTAKE_BRIEFING",
+  "name": "Intake & Briefing de Proyecto (Premium)",
+  "version": "1.0.0",
+  "trigger": "Activar briefing",
+  "rules": [
+    "Priorizar REGLA BARRIGA: Investigar el sector antes de proponer.",
+    "Formato de respuesta: Checklist interactivo de 5 bloques.",
+    "Bloqueo de ejecución: No generar código hasta recibir 'MANIFEST APPROVED'.",
+    "Generar archivo docs/MANIFEST.md al inicio para trazabilidad."
+  ],
+  "output_files": ["docs/01_BRIEFING.md"],
+  "manifest_update": "BRIEFING_APPROVED",
+  "checklist_structure": {
+    "1. Negocio": ["Propuesta de valor", "KPIs de éxito", "Target"],
+    "2. Stack": ["Frontend", "Backend", "Base de Datos", "Auth"],
+    "3. UX/UI": ["Design System", "Atomic Design components", "Accesibilidad"],
+    "4. Infra": ["Hosting", "CI/CD Pipeline", "Dockerization"],
+    "5. Riesgos": ["Limitaciones de API", "Costes", "Escalabilidad"]
+  }
+}

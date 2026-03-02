@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_12_ACCESSIBILITY",
+  "name": "Accesibilidad UX (WCAG)",
+  "version": "1.0.0",
+  "trigger": "Definir accesibilidad",
+  "requirements": ["MANIFEST: WIREFRAMES_COMPLETED"],
+  "rules": [
+    "Garantizar cumplimiento estricto del estándar WCAG 2.1 nivel AA.",
+    "Definir mapa de navegación por teclado y gestión de foco visible.",
+    "Establecer ratios de contraste mínimos (4.5:1 texto normal, 3:1 texto grande/UI).",
+    "Mapear los roles y etiquetas ARIA necesarios para componentes interactivos dinámicos."
+  ],
+  "output_files": [
+    "docs/12_ACCESSIBILITY.md"
+  ],
+  "manifest_update": "ACCESSIBILITY_DEFINED"
+}

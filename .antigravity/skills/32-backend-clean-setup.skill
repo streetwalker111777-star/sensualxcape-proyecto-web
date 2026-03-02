@@ -1,0 +1,20 @@
+{
+  "skill_id": "SKILL_32_BACKEND_CLEAN_SETUP",
+  "name": "Setup Backend y Estructura Clean",
+  "version": "1.0.0",
+  "trigger": "Inicializar backend clean architecture",
+  "requirements": ["MANIFEST: TECHNICAL_SEO_IMPLEMENTED"],
+  "rules": [
+    "Aplicar Clean Architecture o Hexagonal estricta: Capas separadas para Domain, Application, Infrastructure y Presentation.",
+    "Implementar inyección de dependencias o patrón módulo para desacoplar código.",
+    "Configurar sistema de Logging centralizado (Winston, Pino) categorizado por entorno (Dev/Prod).",
+    "Crear middleware global de manejo de excepciones (Error Handler) que oculte stack traces en producción.",
+    "Centralizar carga de variables de entorno con validación tipada estricta."
+  ],
+  "output_files": [
+    "src/backend/core/errors.ts",
+    "src/backend/core/logger.ts",
+    "src/backend/config/index.ts"
+  ],
+  "manifest_update": "BACKEND_SETUP_COMPLETED"
+}

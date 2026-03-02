@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_06_BENCHMARK",
+  "name": "Benchmark y Competencia",
+  "version": "1.0.0",
+  "trigger": "Analizar competencia",
+  "requirements": ["MANIFEST: USER_RESEARCH_COMPLETED"],
+  "rules": [
+    "Realizar búsqueda web (MCP) de 3 competidores directos o referentes del sector.",
+    "Extraer patrones ganadores en UI/UX, Copywriting y Estrategia SEO.",
+    "Identificar explícitamente anti-patrones (errores comunes a evitar en nuestro proyecto).",
+    "Formato tabular de comparación: Competidor | Fortaleza | Debilidad | Oportunidad."
+  ],
+  "output_files": [
+    "docs/06_BENCHMARK.md"
+  ],
+  "manifest_update": "BENCHMARK_COMPLETED"
+}

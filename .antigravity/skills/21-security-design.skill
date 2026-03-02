@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_21_SECURITY_DESIGN",
+  "name": "Seguridad por Diseño",
+  "version": "1.0.0",
+  "trigger": "Configurar modelo de seguridad",
+  "requirements": ["MANIFEST: API_CONTRACTS_DEFINED"],
+  "rules": [
+    "Ejecutar Threat Modeling ligero (identificación de vectores de ataque comunes).",
+    "Definir políticas de Rate Limiting para evitar abusos de API (DDoS/Brute force).",
+    "Establecer directrices estrictas para CORS (dominios permitidos) y protección CSRF/XSS.",
+    "Validar esquema de permisos/roles (RBAC/ABAC) y sanitización obligatoria de todos los inputs (ej: Zod/Joi)."
+  ],
+  "output_files": [
+    "docs/21_SECURITY_MODEL.md",
+    "src/middleware/security.ts"
+  ],
+  "manifest_update": "SECURITY_MODEL_DEFINED"
+}

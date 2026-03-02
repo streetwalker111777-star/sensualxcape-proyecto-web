@@ -1,0 +1,20 @@
+{
+  "skill_id": "SKILL_43_QA_MANUAL_PREMIUM",
+  "name": "QA Manual Premium y Verificación",
+  "version": "1.0.0",
+  "trigger": "Generar checklist QA manual",
+  "requirements": [
+    "MANIFEST: FRONTEND_TESTS_IMPLEMENTED",
+    "MANIFEST: BACKEND_TESTS_IMPLEMENTED"
+  ],
+  "rules": [
+    "Generar un Checklist de Verificación Manual Exhaustivo estructurado en: UX, Copywriting, Responsive y A11y.",
+    "Incluir matriz de validación Cross-Browser (Chrome, Safari, Firefox, Edge) y Cross-Device (iOS, Android, Desktop).",
+    "Definir pasos para auditoría manual de Performance (Simulación de redes 3G lentas en DevTools).",
+    "Bloquear el paso a Staging si algún punto crítico del QA Manual está desmarcado."
+  ],
+  "output_files": [
+    "docs/43_QA_CHECKLIST.md"
+  ],
+  "manifest_update": "QA_MANUAL_CHECKLIST_GENERATED"
+}

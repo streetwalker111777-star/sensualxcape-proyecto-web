@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_40_TEST_STRATEGY",
+  "name": "Estrategia de Testing Global",
+  "version": "1.0.0",
+  "trigger": "Definir estrategia de testing",
+  "requirements": ["MANIFEST: BACKUPS_CONFIGURED"],
+  "rules": [
+    "Definir la Pirámide de Testing: 70% Unitarios, 20% Integración, 10% E2E.",
+    "Establecer directrices para Contract Tests en la comunicación entre microservicios o Frontend/Backend.",
+    "Definir Smoke Tests obligatorios para validación rápida post-despliegue.",
+    "Exigir un Threshold de Cobertura (Coverage) mínimo del 80% en la capa de lógica de negocio (Dominio/Servicios)."
+  ],
+  "output_files": [
+    "docs/40_TEST_STRATEGY.md",
+    "jest.config.js"
+  ],
+  "manifest_update": "TEST_STRATEGY_DEFINED"
+}

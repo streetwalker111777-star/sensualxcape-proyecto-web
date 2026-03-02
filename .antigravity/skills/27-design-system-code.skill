@@ -1,0 +1,19 @@
+{
+  "skill_id": "SKILL_27_DESIGN_SYSTEM_CODE",
+  "name": "Implementación del Design System en Código",
+  "version": "1.0.0",
+  "trigger": "Codificar design system",
+  "requirements": ["MANIFEST: FRONTEND_FRAMEWORK_READY"],
+  "rules": [
+    "Traducir los Design Tokens (colores, tipografía, espaciado) a configuración pura de Tailwind CSS o variables CSS.",
+    "Desarrollar los componentes base (Atoms y Molecules: Botones, Inputs, Cards) con variantes completas (cva o similar).",
+    "Asegurar todos los estados interactivos (hover, focus-visible, disabled, loading).",
+    "Inicializar Storybook para visualización y prueba aislada de componentes (opcional/recomendado)."
+  ],
+  "output_files": [
+    "src/components/ui/button.tsx",
+    "src/components/ui/input.tsx",
+    "tailwind.config.ts"
+  ],
+  "manifest_update": "DESIGN_SYSTEM_IMPLEMENTED"
+}

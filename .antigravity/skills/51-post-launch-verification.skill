@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_51_POST_LAUNCH_VERIFICATION",
+  "name": "Verificación Post-Launch y Hotfixes",
+  "version": "1.0.0",
+  "trigger": "Verificar post-lanzamiento",
+  "requirements": ["MANIFEST: RELEASE_MANAGEMENT_CONFIGURED"],
+  "rules": [
+    "Ejecutar pruebas automatizadas en producción (solo operaciones de lectura o cuentas de test aisladas).",
+    "Activar protocolo de 'Hyper-care': Monitoreo intensivo de logs y métricas durante las primeras 24-72h post-lanzamiento.",
+    "Definir el 'Hotfix Protocol': Flujo estricto de rama hotfix -> main -> despliegue rápido saltando tests no críticos si hay un SEV-1.",
+    "Validar que el SLA de los endpoints críticos se mantenga por debajo del umbral establecido."
+  ],
+  "output_files": [
+    "docs/incidents/HOTFIX_PROTOCOL.md"
+  ],
+  "manifest_update": "POST_LAUNCH_VERIFIED"
+}

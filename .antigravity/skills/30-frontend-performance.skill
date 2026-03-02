@@ -1,0 +1,19 @@
+{
+  "skill_id": "SKILL_30_FRONTEND_PERFORMANCE",
+  "name": "Performance Frontend",
+  "version": "1.0.0",
+  "trigger": "Optimizar performance frontend",
+  "requirements": ["MANIFEST: PREMIUM_FORMS_IMPLEMENTED"],
+  "rules": [
+    "Implementar optimización de imágenes (WebP/AVIF, blur-up placeholders) obligatoria.",
+    "Configurar Lazy Loading para componentes pesados y debajo del fold (Intersection Observer).",
+    "Establecer Code Splitting agresivo a nivel de ruta y componente.",
+    "Configurar políticas de Caching (Cache-Control, SWR) y Service Workers si es PWA.",
+    "Implementar Prefetching inteligente de enlaces visibles para transiciones instantáneas."
+  ],
+  "output_files": [
+    "next.config.js",
+    "src/lib/performance.ts"
+  ],
+  "manifest_update": "FRONTEND_PERFORMANCE_OPTIMIZED"
+}

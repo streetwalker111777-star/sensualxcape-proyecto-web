@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_09_INFO_ARCHITECTURE",
+  "name": "Arquitectura de Información (IA)",
+  "version": "1.0.0",
+  "trigger": "Diseñar arquitectura de información",
+  "requirements": ["MANIFEST: TELEMETRY_DEFINED"],
+  "rules": [
+    "Crear Sitemap completo con jerarquía de páginas (Tier 1, Tier 2, Tier 3).",
+    "Definir estructura de navegación principal (Navbar) y secundaria (Footer).",
+    "Diseñar taxonomía de URLs optimizada para SEO (ej: /categoria/subcategoria/slug).",
+    "Generar esquema de enlazado interno (Internal Linking) entre páginas pilar."
+  ],
+  "output_files": [
+    "docs/09_ARCHITECTURE.md",
+    "src/lib/routes.ts"
+  ],
+  "manifest_update": "IA_DEFINED"
+}

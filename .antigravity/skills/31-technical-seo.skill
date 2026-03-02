@@ -1,0 +1,20 @@
+{
+  "skill_id": "SKILL_31_TECHNICAL_SEO",
+  "name": "SEO Técnico Frontend",
+  "version": "1.0.0",
+  "trigger": "Configurar SEO técnico",
+  "requirements": ["MANIFEST: FRONTEND_PERFORMANCE_OPTIMIZED"],
+  "rules": [
+    "Generar dinámicamente sitemap.xml y robots.txt indexando solo páginas públicas.",
+    "Inyectar metadatos dinámicos, Open Graph (OG) y Twitter Cards en el Root Layout.",
+    "Implementar etiquetas Canonical en todas las páginas para evitar contenido duplicado.",
+    "Generar e inyectar Schema.org (JSON-LD) para fragmentos enriquecidos (LocalBusiness, Article, WebSite).",
+    "Añadir etiquetas hreflang automáticas si la configuración i18n está activada."
+  ],
+  "output_files": [
+    "src/app/sitemap.ts",
+    "src/app/robots.ts",
+    "src/components/seo/schema-org.tsx"
+  ],
+  "manifest_update": "TECHNICAL_SEO_IMPLEMENTED"
+}

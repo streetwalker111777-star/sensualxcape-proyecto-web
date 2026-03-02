@@ -1,0 +1,19 @@
+{
+  "skill_id": "SKILL_28_PAGES_SECTIONS",
+  "name": "Páginas y Secciones (Templates)",
+  "version": "1.0.0",
+  "trigger": "Generar páginas principales",
+  "requirements": ["MANIFEST: DESIGN_SYSTEM_IMPLEMENTED"],
+  "rules": [
+    "Ensamblar componentes para crear las vistas completas definidas en el Sitemap (Home, Pricing, About, etc.).",
+    "Inyectar metadatos SEO (OpenGraph, Title, Description) específicos para cada página.",
+    "Garantizar fluidez responsive usando la cuadrícula (Grid/Flexbox) definida en los wireframes.",
+    "Implementar los Empty States y Loading Skeletons en las secciones dinámicas."
+  ],
+  "output_files": [
+    "src/app/(marketing)/page.tsx",
+    "src/app/(marketing)/pricing/page.tsx",
+    "src/components/blocks/hero.tsx"
+  ],
+  "manifest_update": "CORE_PAGES_IMPLEMENTED"
+}

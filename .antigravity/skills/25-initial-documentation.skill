@@ -1,0 +1,19 @@
+{
+  "skill_id": "SKILL_25_INITIAL_DOCUMENTATION",
+  "name": "Documentación Inicial y Runbooks",
+  "version": "1.0.0",
+  "trigger": "Generar documentación técnica",
+  "requirements": ["MANIFEST: ENVIRONMENTS_CONFIGURED"],
+  "rules": [
+    "Crear un README.md profesional (Descripción, Stack, Prerrequisitos, Instalación, Scripts).",
+    "Generar un Runbook (docs/RUNBOOK.md) para resolución de incidentes comunes y despliegue.",
+    "Inicializar la carpeta docs/adr/ (Architecture Decision Records) para documentar por qué se eligen ciertas tecnologías.",
+    "Asegurar que la documentación sea legible tanto por humanos como por los agentes del ecosistema."
+  ],
+  "output_files": [
+    "README.md",
+    "docs/RUNBOOK.md",
+    "docs/adr/0001-initial-architecture.md"
+  ],
+  "manifest_update": "DOCUMENTATION_INITIALIZED"
+}

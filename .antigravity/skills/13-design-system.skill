@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_13_DESIGN_SYSTEM",
+  "name": "Design System y UI Kit (Atomic)",
+  "version": "1.0.0",
+  "trigger": "Generar design system",
+  "requirements": ["MANIFEST: ACCESSIBILITY_DEFINED"],
+  "rules": [
+    "Estructurar los componentes siguiendo la metodología Atomic Design (Atoms, Molecules, Organisms).",
+    "Definir Design Tokens base: Escalas de espaciado, Tipografía (tamaños/pesos), y Paleta de colores semántica.",
+    "Especificar siempre los estados interactivos completos: default, hover, active, focus, disabled, loading.",
+    "Estandarizar set de iconografía requerida."
+  ],
+  "output_files": [
+    "docs/13_DESIGN_SYSTEM.md",
+    "src/styles/tokens.json"
+  ],
+  "manifest_update": "DESIGN_SYSTEM_GENERATED"
+}

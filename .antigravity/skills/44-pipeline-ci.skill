@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_44_PIPELINE_CI",
+  "name": "Pipeline CI (Continuous Integration)",
+  "version": "1.0.0",
+  "trigger": "Configurar pipeline CI",
+  "requirements": ["MANIFEST: QA_MANUAL_CHECKLIST_GENERATED"],
+  "rules": [
+    "Generar el workflow de GitHub Actions (o GitLab CI) para la rama 'main' y PRs.",
+    "Definir los jobs en paralelo: 1. Lint/Format, 2. Unit Tests, 3. E2E Tests, 4. Build de la aplicación.",
+    "Integrar un Security Scan en el código fuente (ej: Snyk, CodeQL o npm audit) fallando el build ante vulnerabilidades 'High/Critical'.",
+    "Configurar la subida de Artefactos (ej: reportes de cobertura, reportes de Playwright) si un test falla para facilitar el debug."
+  ],
+  "output_files": [
+    ".github/workflows/ci.yml",
+    "docs/44_CI_PIPELINE.md"
+  ],
+  "manifest_update": "CI_PIPELINE_CONFIGURED"
+}

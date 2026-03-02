@@ -1,0 +1,19 @@
+{
+  "skill_id": "SKILL_58_COMPLIANCE_PRIVACY",
+  "name": "Compliance y Privacidad (GDPR/SOC2)",
+  "version": "1.0.0",
+  "trigger": "Asegurar compliance legal",
+  "requirements": ["MANIFEST: FINOPS_CONFIGURED"],
+  "rules": [
+    "Implementar anonimización automática o enmascaramiento de datos (PII) en los logs del sistema (nunca guardar passwords, emails o tarjetas en texto plano).",
+    "Generar el flujo técnico automatizado para el cumplimiento de los Derechos ARCO (Acceso, Rectificación, Cancelación y Oposición), incluyendo el 'Derecho al Olvido' (Hard Delete).",
+    "Configurar el Banner de Cookies con bloqueo real de scripts de terceros (Analytics/Ads) hasta que el usuario dé su consentimiento explícito.",
+    "Generar la plantilla base para el Data Processing Agreement (DPA) necesario para auditorías SOC2."
+  ],
+  "output_files": [
+    "src/backend/utils/pii-anonymizer.ts",
+    "src/backend/modules/privacy/gdpr.controller.ts",
+    "docs/58_COMPLIANCE_SOC2.md"
+  ],
+  "manifest_update": "FACTORY_READY_ENTERPRISE_GRADE"
+}

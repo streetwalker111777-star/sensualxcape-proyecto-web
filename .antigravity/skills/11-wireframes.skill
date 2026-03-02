@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_11_WIREFRAMES",
+  "name": "Wireframes (Low-Fi) y Layout",
+  "version": "1.0.0",
+  "trigger": "Diseñar wireframes",
+  "requirements": ["MANIFEST: USER_FLOWS_DEFINED"],
+  "rules": [
+    "Diseñar obligatoriamente con enfoque Mobile-First, escalando posteriormente a Tablet y Desktop.",
+    "Definir la estructura de la cuadrícula (Grid System): 4 columnas mobile, 8 tablet, 12 desktop.",
+    "Esquematizar la jerarquía visual sin detalles estéticos finales (priorizar componentes y posiciones).",
+    "Generar layouts estructurales en pseudo-código o Markdown."
+  ],
+  "output_files": [
+    "docs/11_WIREFRAMES.md"
+  ],
+  "manifest_update": "WIREFRAMES_COMPLETED"
+}

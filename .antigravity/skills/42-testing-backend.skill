@@ -1,0 +1,19 @@
+{
+  "skill_id": "SKILL_42_TESTING_BACKEND",
+  "name": "Testing Backend y APIs",
+  "version": "1.0.0",
+  "trigger": "Implementar testing backend",
+  "requirements": ["MANIFEST: TEST_STRATEGY_DEFINED"],
+  "rules": [
+    "Implementar pruebas de API (Integration Tests) utilizando Supertest contra una base de datos de test en memoria o aislada.",
+    "Crear Mocks estandarizados para todas las integraciones externas (Email, Pagos, Webhooks) usando dependencias inyectables.",
+    "Inyectar pruebas de seguridad básicas en el suite: validación de payloads maliciosos (SQLi, XSS) y verificación de Rate Limit.",
+    "Asegurar que cada endpoint tenga tests para los 'Happy Paths' y al menos 3 casos de error comunes (400, 401, 404)."
+  ],
+  "output_files": [
+    "tests/backend/api/users.spec.ts",
+    "tests/backend/mocks/providers.ts",
+    "tests/backend/security.spec.ts"
+  ],
+  "manifest_update": "BACKEND_TESTS_IMPLEMENTED"
+}

@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_50_RELEASE_MANAGEMENT",
+  "name": "Release Management",
+  "version": "1.0.0",
+  "trigger": "Gestionar release",
+  "requirements": ["MANIFEST: PRE_LAUNCH_CHECKLIST_READY"],
+  "rules": [
+    "Aplicar Semantic Versioning (SemVer: MAJOR.MINOR.PATCH) estricto para cada despliegue.",
+    "Automatizar la generación del archivo CHANGELOG.md basándose en los Conventional Commits.",
+    "Configurar Feature Flags (ej. LaunchDarkly o PostHog) para desacoplar el despliegue de código de la liberación de la funcionalidad.",
+    "Definir 'Ventanas de Despliegue' seguras (ej. evitar pases a producción los viernes por la tarde)."
+  ],
+  "output_files": [
+    "CHANGELOG.md",
+    "docs/50_RELEASE_PROTOCOL.md"
+  ],
+  "manifest_update": "RELEASE_MANAGEMENT_CONFIGURED"
+}

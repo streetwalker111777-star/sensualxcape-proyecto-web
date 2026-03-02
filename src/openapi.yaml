@@ -1,0 +1,17 @@
+openapi: 3.0.0
+info:
+  title: Tapicería Premium API
+  version: 1.0.0
+paths:
+  /leads:
+    post:
+      summary: Crear lead
+      responses:
+        '201':
+          description: Lead creado
+  /fabrics:
+    get:
+      summary: Listar telas
+      responses:
+        '200':
+          description: Lista de telas

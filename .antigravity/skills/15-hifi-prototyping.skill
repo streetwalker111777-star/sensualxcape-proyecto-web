@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_15_HIFI_PROTOTYPING",
+  "name": "Prototipo Hi-Fi e Interacciones",
+  "version": "1.0.0",
+  "trigger": "Definir interacciones y estados",
+  "requirements": ["MANIFEST: BRANDING_DEFINED"],
+  "rules": [
+    "Definir guidelines de animación (Motion Guidelines) usando curvas bezier y duraciones exactas.",
+    "Especificar Microinteracciones para feedback de usuario (ej. hover states, success checks, tooltips).",
+    "Diseñar explícitamente los 'Empty States' (estados vacíos) para listas, búsquedas y dashboards.",
+    "Definir 'Loading States' (Skeleton screens o spinners) y 'Error States'."
+  ],
+  "output_files": [
+    "docs/15_INTERACTIONS_MOTION.md"
+  ],
+  "manifest_update": "PROTOTYPE_INTERACTIONS_DEFINED"
+}

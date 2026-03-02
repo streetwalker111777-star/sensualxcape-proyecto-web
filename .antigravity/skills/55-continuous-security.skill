@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_55_CONTINUOUS_SECURITY",
+  "name": "Seguridad Continua (SecOps)",
+  "version": "1.0.0",
+  "trigger": "Configurar seguridad continua",
+  "requirements": ["MANIFEST: POST_LAUNCH_VERIFIED"],
+  "rules": [
+    "Integrar herramientas SAST (Static Application Security Testing) y DAST (Dynamic Application Security Testing) en el pipeline diario.",
+    "Automatizar el parcheo de vulnerabilidades críticas (CVEs) en contenedores Docker y dependencias del sistema operativo.",
+    "Ejecutar revisiones de permisos IAM en el proveedor Cloud (Principio de Menor Privilegio) trimestralmente.",
+    "Aplicar guías de Hardening a servidores y bases de datos en producción (bloqueo de puertos, firewalls de aplicaciones web - WAF)."
+  ],
+  "output_files": [
+    "docs/55_SECURITY_HARDENING.md"
+  ],
+  "manifest_update": "CONTINUOUS_SECURITY_ACTIVE"
+}

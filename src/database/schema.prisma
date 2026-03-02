@@ -1,0 +1,32 @@
+// This is a skeleton schema for Prisma
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Lead {
+  id        String   @id @default(uuid())
+  email     String
+  name      String
+  phone     String?
+  type      String   // 'B2B' | 'B2C'
+  message   String?
+  createdAt DateTime @default(now())
+
+  @@index([email])
+}
+
+model Fabric {
+  id          String   @id @default(uuid())
+  name        String   @unique
+  reference   String   @unique
+  imageUrl    String
+  category    String
+  composition String?
+
+  @@index([reference])
+}

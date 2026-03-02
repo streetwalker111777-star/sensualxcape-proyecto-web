@@ -1,0 +1,19 @@
+{
+  "skill_id": "SKILL_38_QUERY_OPTIMIZATION",
+  "name": "Optimización de Consultas",
+  "version": "1.0.0",
+  "trigger": "Optimizar consultas de base de datos",
+  "requirements": ["MANIFEST: DB_MIGRATIONS_SETUP_COMPLETED"],
+  "rules": [
+    "Prevenir explícitamente el problema N+1 utilizando Dataloaders or JOINs explícitos en el ORM.",
+    "Imponer paginación obligatoria (Cursor-based o Offset/Limit) en endpoints que devuelvan listas.",
+    "Definir Índices Compuestos y B-Trees en columnas utilizadas frecuentemente en cláusulas WHERE, JOIN y ORDER BY.",
+    "Generar 'Explain Plans' automáticos en el entorno de Dev para detectar consultas lentas (>100ms).",
+    "Evitar SELECT *; extraer únicamente las columnas necesarias para el payload."
+  ],
+  "output_files": [
+    "docs/38_QUERY_OPTIMIZATION.md",
+    "src/database/indexes.sql"
+  ],
+  "manifest_update": "QUERIES_OPTIMIZED"
+}

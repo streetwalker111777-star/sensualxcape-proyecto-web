@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_45_PIPELINE_CD",
+  "name": "Pipeline CD (Continuous Deployment)",
+  "version": "1.0.0",
+  "trigger": "Configurar pipeline CD",
+  "requirements": ["MANIFEST: CI_PIPELINE_CONFIGURED"],
+  "rules": [
+    "Configurar el flujo de despliegue automatizado: Deploy a Staging -> Ejecución de Smoke Tests -> Deploy a Producción.",
+    "Exigir aprobación manual (Approval Gate) en el entorno de Producción para ramas principales.",
+    "Implementar un plan de Rollback automático si los Smoke Tests en Staging o Producción fallan.",
+    "Garantizar la inyección segura de variables de entorno y secretos durante el build/deploy desde el gestor (ej: GitHub Secrets/Vault)."
+  ],
+  "output_files": [
+    ".github/workflows/cd.yml",
+    "docs/45_CD_ROLLBACK_PLAN.md"
+  ],
+  "manifest_update": "CD_PIPELINE_CONFIGURED"
+}

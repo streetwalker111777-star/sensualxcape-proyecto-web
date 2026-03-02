@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_46_INFRA_CDN",
+  "name": "Infraestructura, Hosting y CDN",
+  "version": "1.0.0",
+  "trigger": "Configurar infraestructura y CDN",
+  "requirements": ["MANIFEST: CD_PIPELINE_CONFIGURED"],
+  "rules": [
+    "Definir configuración de DNS y emisión automática de certificados TLS/SSL.",
+    "Establecer políticas agresivas de Caching en la CDN (Cloudflare, Vercel Edge, AWS CloudFront) para assets estáticos.",
+    "Configurar Edge Rules para redirecciones a nivel de red (ej: www a non-www) y bloqueos geográficos o por IP.",
+    "Implementar compresión Brotli/Gzip y headers de seguridad directamente en la capa perimetral."
+  ],
+  "output_files": [
+    "infra/cdn-rules.json",
+    "docs/46_INFRASTRUCTURE.md"
+  ],
+  "manifest_update": "INFRA_CDN_CONFIGURED"
+}

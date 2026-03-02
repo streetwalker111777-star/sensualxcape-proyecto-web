@@ -1,0 +1,20 @@
+{
+  "skill_id": "SKILL_33_AUTH_RBAC",
+  "name": "Autenticación y Roles (RBAC/ABAC)",
+  "version": "1.0.0",
+  "trigger": "Implementar autenticación y roles",
+  "requirements": ["MANIFEST: BACKEND_SETUP_COMPLETED"],
+  "rules": [
+    "Implementar flujo de Registro y Login seguro (hashing con Argon2 o Bcrypt).",
+    "Configurar sesiones o JWT con Refresh Token Rotation y almacenamiento en cookies HttpOnly.",
+    "Definir esquema de control de acceso: RBAC (Roles) o ABAC (Atributos).",
+    "Generar middlewares/guards de protección de rutas y validación de permisos.",
+    "Implementar limitación de intentos fallidos (Brute-force protection) en endpoints de Auth."
+  ],
+  "output_files": [
+    "src/backend/modules/auth/auth.service.ts",
+    "src/backend/middlewares/require-auth.ts",
+    "src/backend/middlewares/require-role.ts"
+  ],
+  "manifest_update": "AUTH_ROLES_IMPLEMENTED"
+}

@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_53_CONTINUOUS_OPTIMIZATION",
+  "name": "Optimización Continua",
+  "version": "1.0.0",
+  "trigger": "Optimizar sistema",
+  "requirements": ["MANIFEST: POST_LAUNCH_VERIFIED"],
+  "rules": [
+    "Monitorizar Core Web Vitals en tiempo real mediante telemetría de usuarios reales (RUM).",
+    "Analizar grabaciones de sesión o heatmaps (ej. Clarity/Hotjar) para detectar cuellos de botella en la UX.",
+    "Medir y optimizar los flujos de conversión (CRO) detectando puntos de abandono en los embudos (Funnels).",
+    "Ejecutar escaneos de accesibilidad recurrentes para asegurar que las nuevas features no rompan el estándar WCAG."
+  ],
+  "output_files": [
+    "docs/53_OPTIMIZATION_GOALS.md"
+  ],
+  "manifest_update": "OPTIMIZATION_LOOP_ACTIVE"
+}

@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_19_DATA_MODELING",
+  "name": "Modelo de Datos (ERD)",
+  "version": "1.0.0",
+  "trigger": "Modelar base de datos",
+  "requirements": ["MANIFEST: ARCHITECTURE_DEFINED"],
+  "rules": [
+    "Definir todas las entidades principales y sus atributos con tipos de datos estrictos.",
+    "Establecer relaciones (1:1, 1:N, N:M) y políticas de borrado en cascada.",
+    "Diseñar el Diagrama de Entidad-Relación (ERD) usando código Mermaid.js.",
+    "Especificar índices críticos para optimización de consultas (Performance) y constraints (Unique, Not Null)."
+  ],
+  "output_files": [
+    "docs/19_DATA_MODEL.md",
+    "src/database/schema.prisma"
+  ],
+  "manifest_update": "DATA_MODEL_DEFINED"
+}

@@ -1,0 +1,20 @@
+{
+  "skill_id": "SKILL_03_STANDARDS_GOVERNANCE",
+  "name": "Sistema de Estándares (Design + Code + Ops)",
+  "version": "1.1.0",
+  "trigger": "Generar manual de estándares",
+  "requirements": ["MANIFEST: SCAFFOLDING_COMPLETED"],
+  "rules": [
+    "Definir Naming: kebab-case para archivos, PascalCase para componentes React, camelCase para funciones.",
+    "Configurar Git: Imponer Conventional Commits (feat:, fix:, chore:) y Trunk Based Development.",
+    "Establecer Performance Budgets: Lighthouse CI > 90, First Load JS < 200kb.",
+    "Definir Accesibilidad: Obligatorio cumplir WCAG 2.1 AA.",
+    "PREMIUM: Inyectar checklist obligatoria en .github/PULL_REQUEST_TEMPLATE.md. Exigir validación de dependencias, linting, tests y revisión visual. El PR es infusionable si hay checkboxes vacíos."
+  ],
+  "output_files": [
+    "docs/03_STANDARDS.md",
+    ".github/PULL_REQUEST_TEMPLATE.md",
+    ".husky/commit-msg"
+  ],
+  "manifest_update": "STANDARDS_ENFORCED"
+}

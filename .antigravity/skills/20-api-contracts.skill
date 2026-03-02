@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_20_API_CONTRACTS",
+  "name": "Contratos de API",
+  "version": "1.0.0",
+  "trigger": "Diseñar contratos de API",
+  "requirements": ["MANIFEST: DATA_MODEL_DEFINED"],
+  "rules": [
+    "Diseñar la especificación bajo el estándar OpenAPI 3.0 (Swagger) o GraphQL Schema.",
+    "Definir explícitamente Endpoints, Métodos (GET, POST, PUT, PATCH, DELETE), Payloads de entrada y salida.",
+    "Estandarizar respuestas de error (Ej: 400 Bad Request, 401 Unauthorized, 404 Not Found, 500 Internal Error) con formato coherente.",
+    "Establecer estrategia de versionado desde el día 1 (ej: /api/v1/resource)."
+  ],
+  "output_files": [
+    "docs/20_API_CONTRACT.md",
+    "src/openapi.yaml"
+  ],
+  "manifest_update": "API_CONTRACTS_DEFINED"
+}

@@ -1,0 +1,20 @@
+{
+  "skill_id": "SKILL_34_CRUD_BUSINESS_LOGIC",
+  "name": "CRUD y Reglas de Negocio",
+  "version": "1.1.0",
+  "trigger": "Generar CRUD y reglas de negocio",
+  "requirements": ["MANIFEST: AUTH_ROLES_IMPLEMENTED"],
+  "rules": [
+    "Generar el flujo completo para cada entidad: Controller -> Service / Use Case -> Repository.",
+    "Implementar la capa de Servicios como único punto de entrada para la lógica de negocio core.",
+    "Aplicar validaciones estrictas de datos de entrada (DTOs) usando esquemas (Zod/Joi) a nivel de rutas/controladores.",
+    "Utilizar un sistema de errores estandarizados (ej. clases AppError) para garantizar respuestas HTTP y payloads consistentes.",
+    "Implementar transacciones de base de datos para operaciones complejas y prohibir consultas directas desde los controladores."
+  ],
+  "output_files": [
+    "src/backend/modules/base/base.repository.ts",
+    "src/backend/modules/base/base.service.ts",
+    "src/backend/core/errors/app-error.ts"
+  ],
+  "manifest_update": "BUSINESS_LOGIC_IMPLEMENTED"
+}

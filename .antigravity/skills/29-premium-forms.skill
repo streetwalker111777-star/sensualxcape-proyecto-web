@@ -1,0 +1,19 @@
+{
+  "skill_id": "SKILL_29_PREMIUM_FORMS",
+  "name": "Formularios Premium",
+  "version": "1.0.0",
+  "trigger": "Implementar formularios",
+  "requirements": ["MANIFEST: CORE_PAGES_IMPLEMENTED"],
+  "rules": [
+    "Usar React Hook Form + validadores de esquema (Zod/Yup) para validación estricta cliente/servidor.",
+    "Implementar feedback de errores accesible y amigable (mensajes claros, no solo borde rojo).",
+    "Añadir persistencia de datos (autosave en local storage) para formularios largos.",
+    "Inyectar protección anti-spam silenciosa (Honeypot) o integración con reCAPTCHA/Turnstile.",
+    "Manejar estados de envío (Loading, Success, Error general)."
+  ],
+  "output_files": [
+    "src/components/forms/contact-form.tsx",
+    "src/lib/validations/form-schemas.ts"
+  ],
+  "manifest_update": "PREMIUM_FORMS_IMPLEMENTED"
+}

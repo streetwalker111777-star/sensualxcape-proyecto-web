@@ -1,0 +1,19 @@
+{
+  "skill_id": "SKILL_57_FINOPS_MANAGEMENT",
+  "name": "FinOps y Optimización de Costos",
+  "version": "1.0.0",
+  "trigger": "Configurar FinOps y control de costos",
+  "requirements": ["MANIFEST: PRODUCT_EVOLUTION_ACTIVE"],
+  "rules": [
+    "Configurar alertas de presupuesto (Billing Alerts) rígidas en el proveedor Cloud (AWS/GCP/Vercel) al 50%, 75% y 90% del límite mensual.",
+    "Imponer etiquetado obligatorio (Tagging) en todos los recursos de infraestructura (ej. env:production, project:tapizados) para trazabilidad de gasto.",
+    "Implementar scripts de auto-apagado (Auto-shutdown) para entornos de Staging y Dev durante los fines de semana o fuera de horario laboral.",
+    "Generar un dashboard o reporte automatizado mensual de 'Costos por Tenant' si el modelo es SaaS."
+  ],
+  "output_files": [
+    "infra/budgets.tf",
+    "scripts/auto-shutdown.sh",
+    "docs/57_FINOPS_POLICY.md"
+  ],
+  "manifest_update": "FINOPS_CONFIGURED"
+}

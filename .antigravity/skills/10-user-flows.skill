@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_10_USER_FLOWS",
+  "name": "Flujos de Usuario (User Flows)",
+  "version": "1.0.0",
+  "trigger": "Generar flujos de usuario",
+  "requirements": ["MANIFEST: IA_DEFINED"],
+  "rules": [
+    "Definir paso a paso los flujos críticos: Onboarding, Checkout/Compra, Contacto y Autenticación.",
+    "Mapear siempre el 'Happy Path' y los 'Edge Cases' (caminos de error y recuperación).",
+    "Identificar posibles puntos de fricción y proponer mitigaciones UX.",
+    "Generar representación visual de los flujos usando código Mermaid.js."
+  ],
+  "output_files": [
+    "docs/10_USER_FLOWS.md"
+  ],
+  "manifest_update": "USER_FLOWS_DEFINED"
+}

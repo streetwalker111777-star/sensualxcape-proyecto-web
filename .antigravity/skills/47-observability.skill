@@ -1,0 +1,20 @@
+{
+  "skill_id": "SKILL_47_OBSERVABILITY",
+  "name": "Observabilidad",
+  "version": "1.0.0",
+  "trigger": "Configurar observabilidad",
+  "requirements": ["MANIFEST: INFRA_CDN_CONFIGURED"],
+  "rules": [
+    "Implementar Logs Estructurados (JSON) con Correlation IDs para rastrear peticiones a través de múltiples servicios.",
+    "Configurar recolección de Métricas de sistema (CPU, Memoria) y Métricas de negocio (Conversiones, Errores 5xx).",
+    "Integrar Trazas Distribuidas (OpenTelemetry) para identificar cuellos de botella en la base de datos o APIs externas.",
+    "Establecer Alertas automatizadas en Slack/Email para caídas de tráfico, picos de errores o latencia alta.",
+    "Configurar Uptime Monitoring (ej: BetterStack, Datadog) comprobando el health-check endpoint cada 60 segundos."
+  ],
+  "output_files": [
+    "src/lib/logger.ts",
+    "src/backend/core/health.controller.ts",
+    "docs/47_OBSERVABILITY.md"
+  ],
+  "manifest_update": "OBSERVABILITY_IMPLEMENTED"
+}

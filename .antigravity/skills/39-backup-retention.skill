@@ -1,0 +1,20 @@
+{
+  "skill_id": "SKILL_39_BACKUP_RETENTION",
+  "name": "Backups y Retención de Datos",
+  "version": "1.0.0",
+  "trigger": "Configurar estrategia de backups",
+  "requirements": ["MANIFEST: DB_MIGRATIONS_SETUP_COMPLETED"],
+  "rules": [
+    "Definir y documentar RPO (Recovery Point Objective) y RTO (Recovery Time Objective) según SLA del proyecto.",
+    "Configurar copias de seguridad lógicas (pg_dump) y físicas (WAL archiving) automatizadas vía CRON o Cloud Provider.",
+    "Establecer políticas de retención de datos (ej: diarias por 7 días, semanales por 1 mes, mensuales por 1 año).",
+    "Redactar script de 'Disaster Recovery' para restaurar la base de datos en menos de 15 minutos.",
+    "Cifrar obligatoriamente los archivos de backup en reposo (S3/GCS KMS)."
+  ],
+  "output_files": [
+    "scripts/db-backup.sh",
+    "scripts/db-restore.sh",
+    "docs/39_DISASTER_RECOVERY.md"
+  ],
+  "manifest_update": "BACKUPS_CONFIGURED"
+}

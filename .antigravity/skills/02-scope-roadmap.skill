@@ -1,0 +1,14 @@
+{
+  "skill_id": "SKILL_02_SCOPE_ROADMAP",
+  "name": "Scope & Roadmap Engine",
+  "version": "1.0.0",
+  "trigger": "Generar roadmap",
+  "requirements": ["MANIFEST: BRIEFING_APPROVED"],
+  "rules": [
+    "Dividir el desarrollo en 3 fases: MVP (Core), V1 (Ajuste), V2 (Escala).",
+    "Establecer 'Anti-Scope-Creep': Listar al menos 3 funciones que NO se incluirán en el MVP.",
+    "Definir 'Definition of Done' (DoD) para cada Milestone (ej: Tests pasados, Responsive OK).",
+    "Formato de salida obligatorio: Tablas de Markdown con prioridades P0, P1, P2."
+  ],
+  "output_files": ["docs/02_ROADMAP.md"]
+}

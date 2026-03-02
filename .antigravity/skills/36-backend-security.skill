@@ -1,0 +1,20 @@
+{
+  "skill_id": "SKILL_36_BACKEND_SECURITY",
+  "name": "Seguridad Backend Avanzada",
+  "version": "1.0.0",
+  "trigger": "Reforzar seguridad backend",
+  "requirements": ["MANIFEST: EXTERNAL_INTEGRATIONS_CONFIGURED"],
+  "rules": [
+    "Inyectar cabeceras de seguridad HTTP estrictas (Helmet, CSP, HSTS, X-Content-Type-Options).",
+    "Implementar Rate Limiting granular por IP y por usuario autenticado (ej: Redis-based rate limiter).",
+    "Sanitizar estrictamente todas las entradas para prevenir inyecciones NoSQL/SQL y XSS (strip-tags, express-mongo-sanitize).",
+    "Añadir middleware de Auditoría (Audit Trails) para registrar quién modificó qué, cuándo y desde dónde (IP/User-Agent).",
+    "Ocultar firmas del servidor (ej: X-Powered-By: Express)."
+  ],
+  "output_files": [
+    "src/backend/middlewares/rate-limiter.ts",
+    "src/backend/middlewares/audit-logger.ts",
+    "src/backend/middlewares/security-headers.ts"
+  ],
+  "manifest_update": "BACKEND_SECURITY_ENFORCED"
+}

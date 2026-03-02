@@ -1,0 +1,19 @@
+{
+  "skill_id": "SKILL_24_ENVIRONMENTS_CONFIG",
+  "name": "Entornos y Configuración",
+  "version": "1.0.0",
+  "trigger": "Configurar entornos de despliegue",
+  "requirements": ["MANIFEST: QUALITY_TOOLING_INSTALLED"],
+  "rules": [
+    "Definir el ciclo de vida de los entornos: Development, Staging, Production.",
+    "Generar plantillas de variables de entorno (.env.example) sin secretos reales.",
+    "Implementar un validador de variables de entorno en tiempo de ejecución (ej: fallar el build si falta una API Key en config/env.ts).",
+    "Establecer estructura para Feature Toggles (activación/desactivación de características en runtime)."
+  ],
+  "output_files": [
+    ".env.example",
+    "src/config/env.ts",
+    "docs/24_ENVIRONMENTS.md"
+  ],
+  "manifest_update": "ENVIRONMENTS_CONFIGURED"
+}

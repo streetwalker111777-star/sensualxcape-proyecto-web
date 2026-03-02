@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_07_VALUE_PROP",
+  "name": "Propuesta de Valor y Mensajería",
+  "version": "1.0.0",
+  "trigger": "Definir propuesta de valor",
+  "requirements": ["MANIFEST: BENCHMARK_COMPLETED"],
+  "rules": [
+    "Crear un Tagline principal (H1) orientado a conversión y SEO.",
+    "Definir 3-4 pilares de copy (Beneficios clave).",
+    "Establecer el tono de voz de la marca (Ej: Profesional, Cercano, Técnico, Lujo).",
+    "Mapear las 3 objeciones principales de los usuarios y redactar las respuestas para contrarrestarlas (FAQ base)."
+  ],
+  "output_files": [
+    "docs/07_MESSAGING.md"
+  ],
+  "manifest_update": "MESSAGING_DEFINED"
+}

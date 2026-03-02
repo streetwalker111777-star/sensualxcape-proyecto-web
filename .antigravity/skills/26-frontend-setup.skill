@@ -1,0 +1,19 @@
+{
+  "skill_id": "SKILL_26_FRONTEND_SETUP",
+  "name": "Setup Frontend Framework",
+  "version": "1.0.0",
+  "trigger": "Configurar framework frontend",
+  "requirements": ["MANIFEST: DOCUMENTATION_INITIALIZED"],
+  "rules": [
+    "Configurar el sistema de enrutamiento base (ej: Next.js App Router).",
+    "Crear el layout principal (RootLayout) con inyección de fuentes, metadatos SEO base y providers.",
+    "Definir estrategia de renderizado por página (SSR, SSG, ISR) según el requerimiento del proyecto.",
+    "Instalar y configurar el sistema de internacionalización (i18n) si el brief lo requiere."
+  ],
+  "output_files": [
+    "src/app/layout.tsx",
+    "src/app/page.tsx",
+    "src/app/not-found.tsx"
+  ],
+  "manifest_update": "FRONTEND_FRAMEWORK_READY"
+}

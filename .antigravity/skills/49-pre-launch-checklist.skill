@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_49_PRE_LAUNCH_CHECKLIST",
+  "name": "Pre-Launch Checklist (Go-Live Guard)",
+  "version": "1.0.0",
+  "trigger": "Generar checklist pre-lanzamiento",
+  "requirements": ["MANIFEST: INCIDENT_MANAGEMENT_DEFINED"],
+  "rules": [
+    "Generar la checklist definitiva antes de liberar a producción (Go-Live).",
+    "Exigir validación positiva del QA manual, tests E2E y cumplimiento de Performance Budgets (Lighthouse > 90).",
+    "Verificar que el SEO técnico (Sitemaps, Robots.txt) y el trackeo de Analytics estén funcionando en el entorno real.",
+    "Confirmar la existencia de Backups verificados y escaneos de seguridad en limpio.",
+    "Revisar cumplimiento legal: Política de Cookies, Privacidad (GDPR/CCPA) y Términos de Servicio accesibles."
+  ],
+  "output_files": [
+    "docs/49_GO_LIVE_CHECKLIST.md"
+  ],
+  "manifest_update": "PRE_LAUNCH_CHECKLIST_READY"
+}

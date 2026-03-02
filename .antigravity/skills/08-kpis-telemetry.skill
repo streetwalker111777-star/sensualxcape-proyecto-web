@@ -1,0 +1,18 @@
+{
+  "skill_id": "SKILL_08_KPIS_TELEMETRY",
+  "name": "Definición de KPIs y Telemetría",
+  "version": "1.0.0",
+  "trigger": "Definir telemetría",
+  "requirements": ["MANIFEST: MESSAGING_DEFINED"],
+  "rules": [
+    "Definir KPIs de Negocio: Costo por Lead (CPL), Tasa de Conversión, Retención, LTV.",
+    "Definir KPIs de Performance Web (Core Web Vitals): LCP (<2.5s), CLS (<0.1), INP (<200ms).",
+    "Generar esquema de eventos a trackear (Ej: btn_click_pricing, form_submit_contact).",
+    "Configurar estructura para herramientas analíticas (Google Analytics 4, Mixpanel, PostHog)."
+  ],
+  "output_files": [
+    "docs/08_TELEMETRY.md",
+    "src/lib/tracking.ts"
+  ],
+  "manifest_update": "TELEMETRY_DEFINED"
+}

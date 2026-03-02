@@ -1,0 +1,17 @@
+{
+  "skill_id": "SKILL_18_SYSTEM_ARCHITECTURE",
+  "name": "Definición de Arquitectura",
+  "version": "1.0.0",
+  "trigger": "Diseñar arquitectura",
+  "requirements": ["MANIFEST: STACK_DEFINED"],
+  "rules": [
+    "Definir patrón arquitectónico base: Monolito Modular, Microservicios o Serverless.",
+    "Mapear los límites del sistema (System Boundaries) y comunicación entre servicios (REST, GraphQL, gRPC, Eventos).",
+    "Generar diagrama de arquitectura de infraestructura usando sintaxis Mermaid.js.",
+    "Establecer estrategia de escalabilidad horizontal y vertical."
+  ],
+  "output_files": [
+    "docs/18_ARCHITECTURE.md"
+  ],
+  "manifest_update": "ARCHITECTURE_DEFINED"
+}
