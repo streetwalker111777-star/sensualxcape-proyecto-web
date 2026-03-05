@@ -1,5 +1,6 @@
 import { BrandLogo } from "@/components/ui/BrandLogo";
 import Link from "next/link";
+import AuthForm from "@/components/auth/AuthForm";
 
 export default function LoginPage() {
     return (
@@ -21,10 +22,7 @@ export default function LoginPage() {
 
             <div className="mt-8 sm:mx-auto sm:w-full sm:max-w-md">
                 <div className="px-4 py-8 shadow sm:rounded-lg sm:px-10 bg-[var(--surface)] border border-[var(--line)]">
-                    {/* LoginForm Placeholder for Phase 4 */}
-                    <div className="flex items-center justify-center p-6 border-2 border-dashed rounded-md border-[var(--line)]">
-                        <span className="text-xs tracking-widest uppercase text-[var(--text-main)]/40 font-bold">Mockup Auth Form (Próxima Fase)</span>
-                    </div>
+                    <AuthForm type="login" />
                 </div>
             </div>
         </div>
