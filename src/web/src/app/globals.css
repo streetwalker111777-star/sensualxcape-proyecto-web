@@ -1,33 +1,103 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #1a1a1a;
-  --primary: #000000;
-  --secondary: #c5a059;
-  --muted: #666666;
-}
-
 @theme {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-primary: var(--primary);
-  --color-secondary: var(--secondary);
-  --color-muted: var(--muted);
-  
-  --font-serif: var(--font-playfair);
-  --font-sans: var(--font-inter);
+  --color-background: var(--bg);
+  --color-surface: var(--surface);
+  --color-accent: var(--accent);
+  --color-accent-deep: var(--accent-deep);
+  --color-accent-rose: var(--accent-rose);
+  --color-line: var(--line);
+  --color-text-main: var(--text-main);
+
+  --font-serif: "Playfair Display", "Cormorant Garamond", serif;
+  --font-sans: "Inter", "Source Sans Pro", sans-serif;
+  --font-display: "Montserrat", "Poppins", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    /* Strict Dark Luxury Brand Tokens */
+    --bg: #000000;
+    --surface: #111111;
+    --accent: #C40000;
+    --accent-deep: #E50914;
+    --accent-rose: #C40000;
+    --line: rgba(255, 255, 255, 0.08);
+    /* Adjusted for pure black bg contrast */
+    --text-main: #FFFFFF;
+    --text-muted: #CFCFCF;
+    color-scheme: dark;
+  }
+
+  /* Force Dark Theme universally as requested (Premium Nightlife Aesthetic) */
+  [data-theme="light"] {
+    --bg: #000000;
+    --surface: #111111;
+    --accent: #C40000;
+    --accent-deep: #E50914;
+    --accent-rose: #C40000;
+    --line: rgba(255, 255, 255, 0.08);
+    --text-main: #FFFFFF;
+    --text-muted: #CFCFCF;
+    color-scheme: dark;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  body {
+    background-color: var(--bg);
+    color: var(--text-main);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.5px;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Utilities for the expected hover lifts and smooth scaling */
+  .hover-lift {
+    @apply transition-transform duration-[180ms] ease-out hover:-translate-y-[6px];
+  }
+
+  .hover-scale {
+    @apply transition-all duration-[180ms] ease-out hover:scale-103;
+  }
+
+  .border-highlight {
+    @apply border border-[var(--line)] hover:border-[var(--accent)] transition-colors duration-200;
+  }
+
+  .card-surface {
+    @apply bg-[var(--surface)] border border-[var(--line)] rounded-xl;
+  }
+
+  /* Animación shine referida en el prompt para logos/botón */
+  @keyframes shine {
+    0% {
+      background-position: 200% center;
+    }
+
+    100% {
+      background-position: -200% center;
+    }
+  }
+
+  .animate-shine {
+    animation: shine 1.2s ease-in-out infinite;
+  }
 }
